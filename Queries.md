@@ -60,4 +60,4 @@ For example, to match everyone in groups 1-7 and also group 13, you would do `gr
 ##Inverting queries
 You can also invert queries. To invert, you add a tilde (~) to the front of it.
 
-For example, to match everyone that is NOT in group 1, you would type `~group:1`
+For example, to match everyone that is NOT in group 1, you would type `~group:1`.
