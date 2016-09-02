@@ -5,7 +5,7 @@ A `KEY` column doesn't specify mods. Instead, you specify *queries.* Queries all
 
 Queries are denoted like this:
 
-`[name]:[range]`
+`[~ if inverted][name]:[range]`
 
 and separated by `&`.
 
