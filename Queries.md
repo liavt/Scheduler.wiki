@@ -1,4 +1,5 @@
-#Queries
+# Queries
+
 On your control panel, the first row of the schedule specify times. However, putting the word `KEY` allows you to put queries. The first cell in the time row MUST be the word `KEY`.
 
 A `KEY` column doesn't specify mods. Instead, you specify *queries.* Queries allow you to specify which student goes where.
@@ -17,7 +18,7 @@ To have all students in cohorts that start with a letter from a to f, you would 
 
 `cohort:a-f`
 
-##Query types
+## Query types
 
 There are currently 5 type of queries you can do:
 
@@ -29,7 +30,7 @@ There are currently 5 type of queries you can do:
 | firstname | Checks a student's first name |
 | lastname  | Checks a student's last name  |
 
-##Ranges
+## Ranges
 
 All queries except for `group` can take in a single parameter, or a range. A single parameter will only match that, while a range is specified by `-`.
 
@@ -44,20 +45,20 @@ Here are some examples using the `lote` query:
 | Everyone in French 1-3 | lote: FI-FIII |
 
 
-##Multiple Queries
-###Different types
+## Multiple Queries
+### Different types
 To have queries of different types, you will need to add an ampersand (&) and then another query.
 
 For example, to match everyone in cohort `foo` and groups `1-7` you would do `cohort:foo&group:1-7`
 
 There is no limit to how many commands you can add.
 
-###Same types
+### Same types
 You can have multiple queries of the same type. It will add themselves.
 
 For example, to match everyone in groups 1-7 and also group 13, you would do `group:1-7&group:13`
 
-##Inverting queries
+## Inverting queries
 You can also invert queries. To invert, you add a tilde (~) to the front of it.
 
 For example, to match everyone that is NOT in group 1, you would type `~group:1`.
